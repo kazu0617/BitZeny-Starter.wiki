@@ -79,10 +79,9 @@ address=
 [6] BitZenyPool　寛 永 通 宝
 [49] その他(MPOS)
 ---ここからNOMP(Mining Fee逆順)---
-[50] BitZeny 2.0 採掘試験場(Fee:0% BlockBonus:5ZNY)
-[51] WPOOL(Fee:0.1%)
-[52] kruptos:BitZeny Pool(Fee:0.1%)
-[53] Bluepool(Fee:1%)
+[50] WPOOL(Fee:0.1%)
+[51] kruptos:BitZeny Pool(Fee:0.1%)
+[52] Bluepool(Fee:1%)
 [99] その他(NOMP)
 ```
 これ結構悩みました(･ω･実際、Bunnyminingさんに関しては結構使っているんですが、Fee0%から一番変更してもおかしくないプールになってますので…あと、東京鯖が一番上なのは単純に自分が**東京鯖推し**だからです。それだけです。寛永通宝さんに関してはLapoolを除いて今一番多いので一番下に挿せてもらいました。<br>
