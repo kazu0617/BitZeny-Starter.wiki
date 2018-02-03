@@ -66,7 +66,7 @@ address=
 
 ### [1]ワークサーバータイプ/ワークサーバー
 ```
-サーバー名を選択してください（2018/01/25現在）
+サーバー名を選択してください（2018/02/03現在）
 （ここのプリセットに用意されているのは高難易度のもののみです。）
 （中難易度、低難易度のものはその他を設定の上URLをコピーしてきて下さい）
 ---MPOS(Mining Fee:0%のサーバーのみ記載)---
@@ -74,14 +74,16 @@ address=
 [1] Happy Miner
 [2] ココアプール
 [3] ぷりぷりぷーる（bitzeny）
-[4] powerpool for BitZeny
-[5] Bunnymining
-[6] BitZenyPool　寛 永 通 宝
+[4] Knyacki pool
+[5] powerpool for BitZeny
+[6] Bunnymining
+[7] BitZenyPool　寛 永 通 宝
 [49] その他(MPOS)
 ---ここからNOMP(Mining Fee逆順)---
-[50] WPOOL(Fee:0.1%)
-[51] kruptos:BitZeny Pool(Fee:0.1%)
-[52] Bluepool(Fee:1%)
+[50] WPOOL(Fee:0.1%%)
+[51] kruptos:BitZeny Pool(Fee:0.1%%)
+[52] Daddy-pool(Fee:1%%)
+[53] Bluepool(Fee:1%%)
 [99] その他(NOMP)
 ```
 これ結構悩みました(･ω･実際、Bunnyminingさんに関しては結構使っているんですが、Fee0%から一番変更してもおかしくないプールになってますので…あと、東京鯖が一番上なのは単純に自分が**東京鯖推し**だからです。それだけです。寛永通宝さんに関してはLapoolを除いて今一番多いので一番下に挿せてもらいました。<br>
