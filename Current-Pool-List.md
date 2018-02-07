@@ -1,73 +1,65 @@
-更新が停滞しがちになるので今現在での速報として。
-```
-サーバー名を選択してください（2018/02/06現在）
----MPOS(Mining Fee:0% のサーバーのみ記載)---
-[1] とある鯖管理人が運営するBitZeny採掘所【とさか採掘所】
-> BitZeny2.0 完全対応
-> URL: https://pool1.znymining.net/index.php
-[0] 俺のプール＠東京店
-> BitZeny2.0 仮対応
-> URL: https://bitzeny.mypool.tokyo/
-[3] ぷりぷりぷーる（bitzeny）
-> BitZeny2.0 仮対応
-> URL: https://puripuripool.tk/
-[2] ココアプール
-> BitZeny2.0 未対応
-> URL: https://www.cocoapool.net/
-[4] Knyacki pool
-> BitZeny2.0 未対応
-> URL: https://pool.knyacki.xyz/
-[5] Auriga BitZeny Pool
-> BitZeny2.0 未対応
-> URL: https://zeny.auri.ga/
-[6] 禅風 : A Bitzeny Mining Pool
-> BitZeny2.0 未対応
-> URL: https://zenpoo.nyem.net/
-[7] powerpool for BitZeny
-> BitZeny2.0 未対応
-> URL: https://zny.powerpool.jp/
-[8]コインラッシュ
-> BitZeny2.0 未対応
-> https://coinrush.work/
-[9] Happy Miner
-> BitZeny2.0 未対応
-> URL: https://zny.happy-miner.cc/
-[10] Fi Pool
-> BitZeny2.0 未対応
-> URL: https://fipool.com/
-[11] Bunnymining
-> BitZeny2.0 未対応
-> URL: https://bunnymining.work/bitzeny/
-[12] BitZenyPool　寛 永 通 宝
-> BitZeny2.0 未対応
-> URL: https://portal.bitzenypool.work/
----MPOS(Mining Fee:0% 以外のサーバーを記載)---
-[20] みずたまり ( Fee:1% / TXFee:0 )
-https://bitzeny.mizutamari.work/
-[21] Hoge Pool ( Fee:1% )
-https://hogepool.net/
-[22] MDpool ( Fee:0.2% / TXFee:0.01 )
-https://n-zeny.mdpool.info/
-[23] Miso Soupool ( Fee:0.5% / TXFee:0.1 )
-https://soup.misosi.ru/
-[24] wmapool ( Fee:0.5% / TXFee:0 )
-https://www.wmapool.net/
-[25]銭プール ( Fee:1% / TXFee:0.1 )
-https://zny.coiner.site/
-[49] その他(MPOS)
----ここからNOMP(Mining Fee逆順)---
-[50] WPOOL( Fee:0.1% )
-> URL: https://wpool.work/
-[51] kruptos:BitZeny Pool( Fee:0.1% )
-> URL: http://mining.bit-univ.jp/
-[52] mofumofu.me( Fee:0.1% )
-> URL: https://zny.mofumofu.me/
-[53] Daddy-pool( Fee:1% )
-> URL: http://daddy-pool.work/
-[54] Bluepool( Fee:1% )
-> URL: https://bitzeny.bluepool.info/
-[55] 庶民プール( Fee:1% )
-> URL: https://nomp1.arunyastyle.com/
-```
+[Official]: https://github.com/BitzenyCoreDevelopers/bitzeny/projects/1
+[とある鯖管理人が運営するBitZeny採掘所<br>【とさか採掘所】]: https://pool1.znymining.net/
+[俺のプール＠東京店]: https://bitzeny.mypool.tokyo/
+[ぷりぷりぷーる]: https://puripuripool.tk/
+[ココアプール]: https://www.cocoapool.net/ 
+[Knyacki pool]: https://pool.knyacki.xyz/ 
+[Auriga BitZeny Pool]: https://zeny.auri.ga/
+[禅風 : A Bitzeny Mining Pool]: https://zenpoo.nyem.net/
+[powerpool for BitZeny]: https://zny.powerpool.jp/
+[コインラッシュ]: https://coinrush.work/
+[Happy Miner]: https://zny.happy-miner.cc/
+[Fi Pool]: https://fipool.com/
+[Bunnymining]: https://bunnymining.work/bitzeny/ 
+[BitZenyPool　寛 永 通 宝]: https://portal.bitzenypool.work/ 
+[みずたまり]: https://bitzeny.mizutamari.work/
+[Hoge Pool]: https://hogepool.net/
+[MDpool]: https://n-zeny.mdpool.info/
+[Miso Soupool]: https://soup.misosi.ru/
+[wmapool]: https://www.wmapool.net/
+[銭プール]: https://zny.coiner.site/
+[ZenyPool]: https://zenypool.com/
+
+[WPOOL]: https://wpool.work/
+[kruptos:BitZeny Pool]: http://mining.bit-univ.jp/
+[mofumofu.me]: https://zny.mofumofu.me/
+[Daddy-pool]: http://daddy-pool.work/
+[Bluepool]: https://bitzeny.bluepool.info/
+[庶民プール]: https://nomp1.arunyastyle.com/
+
+
+更新が停滞しがちになるので今現在での速報として。（2018/02/07現在）<br>
+また、BitZeny2.0化が進んでいるかに関しましては、半公式プロジェクトのほうでもまとまっておりますので、もしよければ[そちら][Official]もご確認ください。<br>
+
+| Pool名 | Pool Fee | Pool TXFee(Manual) | 2.0対応化情報 | Pool Type
+|:---:|:---:|:---:|:---:|:---:|
+| [とある鯖管理人が運営するBitZeny採掘所<br>【とさか採掘所】] | 0% | 0ZNY | ○ | mpos
+| [俺のプール＠東京店] | 0% | 0.1ZNY | △ | mpos
+| [ぷりぷりぷーる（bitzeny)] | 0% | 0.1ZNY | △ | mpos
+| [ココアプール] | 0% | 0.1ZNY | × | mpos
+| [Knyacki pool] | 0% | 0.1ZNY | × | mpos
+| [Auriga BitZeny Pool] | 0% | 0.1ZNY | × | mpos
+| [禅風 : A Bitzeny Mining Pool] | 0% | 0.1ZNY | × | mpos
+| [powerpool for BitZeny] | 0% | 0.1ZNY | × | mpos
+| [コインラッシュ] | 0% | 0.1ZNY | × | mpos
+| [Happy Miner] | 0% | 0.1ZNY | × | mpos
+| [Fi Pool] | ? | ? | × | mpos
+| [Bunnymining] | 0% | 0.1ZNY | × | mpos
+| [BitZenyPool　寛 永 通 宝] | 0% | 0.1ZNY | × | mpos
+|||||
+| [みずたまり] | 1% | 0ZNY | × | mpos
+| [Hoge Pool] | 1% | 0.1ZNY | × | mpos
+| [MDpool] | 0.2% | 0.01ZNY | × | mpos
+| [Miso Soupool] | 0.5% | 0.1ZNY | × | mpos
+| [wmapool] | 0.5% | 0ZNY | × | mpos
+| [銭プール] | 1% | 0.1ZNY | × | mpos
+| [ZenyPool] | 1% | ? | × | mpos
+|||||
+| [WPOOL] | 0.1% | ? | ? | nomp
+| [kruptos:BitZeny Pool] | 0.1% | ? | × | nomp
+| [mofumofu.me] | 0.1% | ? | ○ | nomp
+| [Daddy-pool] | 1% | ? | × | nomp
+| [Bluepool] | 1% | ? | △ | nomp
+| [庶民プール] | 1% | ? | ○ | nomp
 
 MPOS,NOMPのサーバーはほぼ網羅しているはずです。足りなければ言ってください。
