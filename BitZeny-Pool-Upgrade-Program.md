@@ -3,7 +3,7 @@
 [海外向けツイート]: https://twitter.com/Gameofthebest/status/960129057059844098
 [対応状況-公式]: https://github.com/BitZenyCoreDevelopers/bitzeny/projects/1
 [対応状況-個人まとめ]: https://github.com/kazu0617/BitZeny-Starter/wiki/Current-Pool-List
-# 【BitZeny Pool Upgrade Program（再掲）】
+# 【BitZeny Pool Upgrade Program】
 この企画は、二月中にBitZenyを2.0に更新した国内プールに39ZNYを差し上げる、といった趣旨のものです。<br>
 配布形態に関しましては、こういった感じで配布します。
 1. その方が建てているすべてのプールが2.0に更新された時点で、39ZNY配布
