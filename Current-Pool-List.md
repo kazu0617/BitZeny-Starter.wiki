@@ -35,7 +35,7 @@
 |:---:|:---:|:---:|:---:|:---:|
 | [とある鯖管理人が運営するBitZeny採掘所<br>【とさか採掘所】] | 0% | 0ZNY | ○ | mpos
 | [俺のプール＠東京店] | 0% | 0.1ZNY | △ | mpos
-| [ぷりぷりぷーる（bitzeny)] | 0% | 0.1ZNY | △ | mpos
+| [ぷりぷりぷーる] | 0% | 0.1ZNY | △ | mpos
 | [ココアプール] | 0% | 0.1ZNY | × | mpos
 | [Knyacki pool] | 0% | 0.1ZNY | × | mpos
 | [Auriga BitZeny Pool] | 0% | 0.1ZNY | × | mpos
