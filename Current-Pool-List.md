@@ -9,7 +9,7 @@
 [powerpool for BitZeny]: https://zny.powerpool.jp/
 [コインラッシュ]: https://coinrush.work/
 [Happy Miner]: https://zny.happy-miner.cc/
-[Fi Pool]: https://fipool.com/
+[Fi Pool]: https://fipool.com/bitzeny/
 [Bunnymining]: https://bunnymining.work/bitzeny/ 
 [BitZenyPool　寛 永 通 宝]: https://portal.bitzenypool.work/ 
 [みずたまり]: https://bitzeny.mizutamari.work/
@@ -19,6 +19,7 @@
 [wmapool]: https://www.wmapool.net/
 [銭プール]: https://zny.coiner.site/
 [ZenyPool]: https://zenypool.com/
+[びっとぜにーどっとわーく]:https://bitzeny.work/
 
 [WPOOL]: https://wpool.work/
 [kruptos:BitZeny Pool]: http://mining.bit-univ.jp/
@@ -43,7 +44,7 @@
 | [powerpool for BitZeny] | 0% | 0.1ZNY | × | mpos
 | [コインラッシュ] | 0% | 0.1ZNY | × | mpos
 | [Happy Miner] | 0% | 0.1ZNY | × | mpos
-| [Fi Pool] | ? | ? | × | mpos
+| [Fi Pool] | 0% | ? | × | mpos
 | [Bunnymining] | 0% | 0.1ZNY | × | mpos
 | [BitZenyPool　寛 永 通 宝] | 0% | 0.1ZNY | × | mpos
 |||||
@@ -54,6 +55,7 @@
 | [wmapool] | 0.5% | 0ZNY | × | mpos
 | [銭プール] | 1% | 0.1ZNY | × | mpos
 | [ZenyPool] | 1% | ? | × | mpos
+| [びっとぜにーどっとわーく] | 0.8% | ? | × | mpos
 |||||
 | [WPOOL] | 0.1% | ? | ? | nomp
 | [kruptos:BitZeny Pool] | 0.1% | ? | × | nomp
