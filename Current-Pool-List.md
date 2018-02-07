@@ -64,7 +64,7 @@
 | [WPOOL] | 0.1% | ? | ? | nomp
 | [kruptos:BitZeny Pool] | 0.1% | ? | × | nomp
 | [mofumofu.me] | 0.1% | ? | ○ | nomp
-| [Daddy-pool] | 1% | ? | × | nomp
+| [Daddy-pool] | 1% | ? | △ | nomp
 | [Bluepool] | 1% | ? | △ | nomp
 | [庶民プール] | 1% | ? | ○ | nomp
 |||||
