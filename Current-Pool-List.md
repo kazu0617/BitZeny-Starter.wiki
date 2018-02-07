@@ -32,7 +32,7 @@
 [N-Engine]: https://crypto.n-engine.com/
 [LycheeBit]: https://www.lycheebit.com/
 
-更新が停滞しがちになるので今現在での速報として。（2018/02/07現在）<br>
+今現在、BitZenyに対応した・BitZeny専用のプールリストです。（2018/02/07現在）<br>
 また、BitZeny2.0化が進んでいるかに関しましては、半公式プロジェクトのほうでもまとまっておりますので、もしよければ[そちら][Official]もご確認ください。<br>
 
 | Pool名 | Pool Fee | Pool TXFee(Manual) | 2.0対応化情報 | Pool Type
@@ -71,4 +71,4 @@
 | [N-Engine] | 0% | ? | ○ | yiimp
 | [LycheeBit] | 1% | ? | ○ | yiimp
 
-MPOS,NOMPのサーバーはほぼ網羅しているはずです。足りなければ言ってください。
+今現在存在しているサーバーはほぼ網羅しているはずです。足りなければ言ってください。
