@@ -19,7 +19,8 @@
 [wmapool]: https://www.wmapool.net/
 [銭プール]: https://zny.coiner.site/
 [ZenyPool]: https://zenypool.com/
-[びっとぜにーどっとわーく]:https://bitzeny.work/
+[びっとぜにーどっとわーく]: https://bitzeny.work/
+[Pool-chan!]: https://pool-chan.me/
 
 [WPOOL]: https://wpool.work/
 [kruptos:BitZeny Pool]: http://mining.bit-univ.jp/
@@ -28,6 +29,8 @@
 [Bluepool]: https://bitzeny.bluepool.info/
 [庶民プール]: https://nomp1.arunyastyle.com/
 
+[N-Engine]: https://crypto.n-engine.com/
+[LycheeBit]: https://www.lycheebit.com/
 
 更新が停滞しがちになるので今現在での速報として。（2018/02/07現在）<br>
 また、BitZeny2.0化が進んでいるかに関しましては、半公式プロジェクトのほうでもまとまっておりますので、もしよければ[そちら][Official]もご確認ください。<br>
@@ -56,6 +59,7 @@
 | [銭プール] | 1% | 0.1ZNY | × | mpos
 | [ZenyPool] | 1% | ? | × | mpos
 | [びっとぜにーどっとわーく] | 0.8% | ? | × | mpos
+| [Pool-chan!] | 1% | ? | ○ | mpos
 |||||
 | [WPOOL] | 0.1% | ? | ? | nomp
 | [kruptos:BitZeny Pool] | 0.1% | ? | × | nomp
@@ -63,5 +67,8 @@
 | [Daddy-pool] | 1% | ? | × | nomp
 | [Bluepool] | 1% | ? | △ | nomp
 | [庶民プール] | 1% | ? | ○ | nomp
+|||||
+| [N-Engine] | 0% | ? | ○ | yiimp
+| [LycheeBit] | 1% | ? | ○ | yiimp
 
 MPOS,NOMPのサーバーはほぼ網羅しているはずです。足りなければ言ってください。
