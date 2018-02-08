@@ -42,7 +42,7 @@
 | [ぷりぷりぷーる] | 0% | 0.1ZNY | △ | mpos
 | [ココアプール] | 0% | 0.1ZNY | × | mpos
 | [Knyacki pool] | 0% | 0ZNY | × | mpos
-| [Auriga BitZeny Pool] | 0% | 0.1 | × | mpos
+| [Auriga BitZeny Pool] | 0% | 0.1ZNY | × | mpos
 | [禅風 : A Bitzeny Mining Pool] | 0% | 0.1ZNY | × | mpos
 | [powerpool for BitZeny] | 0% | 0ZNY | × | mpos
 | [コインラッシュ] | 0% | ? | × | mpos
