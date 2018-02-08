@@ -39,15 +39,15 @@
 |:---:|:---:|:---:|:---:|:---:|
 | [とある鯖管理人が運営するBitZeny採掘所<br>【とさか採掘所】] | 0% | 0ZNY | ○ | mpos
 | [俺のプール＠東京店] | 0% | 0.1ZNY | △ | mpos
-| [ぷりぷりぷーる] | 0% | ? | △ | mpos
-| [ココアプール] | 0% | ? | × | mpos
+| [ぷりぷりぷーる] | 0% | 0.1ZNY | △ | mpos
+| [ココアプール] | 0% | 0.1ZNY | × | mpos
 | [Knyacki pool] | 0% | 0ZNY | × | mpos
-| [Auriga BitZeny Pool] | 0% | ? | × | mpos
-| [禅風 : A Bitzeny Mining Pool] | 0% | ? | × | mpos
-| [powerpool for BitZeny] | 0% | ? | × | mpos
+| [Auriga BitZeny Pool] | 0% | 0.1 | × | mpos
+| [禅風 : A Bitzeny Mining Pool] | 0% | 0.1ZNY | × | mpos
+| [powerpool for BitZeny] | 0% | 0ZNY | × | mpos
 | [コインラッシュ] | 0% | ? | × | mpos
 | [Happy Miner] | 0% | 0.0001ZNY | × | mpos
-| [Fi Pool] | 0% | ? | × | mpos
+| [Fi Pool] | 0% | 0.5ZNY | × | mpos
 | [Bunnymining] | 0% | 0.1ZNY | × | mpos
 | [BitZenyPool　寛 永 通 宝] | 0% | 0.1ZNY | × | mpos
 |||||
