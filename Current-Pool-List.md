@@ -22,6 +22,7 @@
 [びっとぜにーどっとわーく]: https://bitzeny.work/
 [Pool-chan!]: https://pool-chan.me/
 
+[人のプール]: http://mining.zinntikumugai.xyz/
 [WPOOL]: https://wpool.work/
 [kruptos:BitZeny Pool]: http://mining.bit-univ.jp/
 [mofumofu.me]: https://zny.mofumofu.me/
@@ -32,14 +33,14 @@
 [N-Engine]: https://crypto.n-engine.com/
 [LycheeBit]: https://www.lycheebit.com/
 
-今現在、BitZenyに対応した・BitZeny専用のプールリストです。（2018/02/10現在）<br>
+今現在、BitZenyに対応した・BitZeny専用のプールリストです。（2018/02/13現在）<br>
 また、BitZeny2.0化が進んでいるかに関しましては、半公式プロジェクトのほうでもまとまっておりますので、もしよければ[そちら][Official]もご確認ください。<br>
 
 | Pool名 | Fee |TX Fee Auto|TX Fee Manual| 2.0化<br>情報 | Pool Type
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| [とある鯖管理人が運営するBitZeny採掘所<br>【とさか採掘所】] | 0% | 0.1ZNY | 0ZNY | ○ | mpos
+| [とある鯖管理人が運営するBitZeny採掘所<br>【とさか採掘所】] | 0% | 0.1ZNY | 0ZNY | 〇 | mpos
 | [俺のプール＠東京店] | 0% | 0.1ZNY | 0.1ZNY | △ | mpos
-| [ぷりぷりぷーる] | 0% | 0.1ZNY | 0.1ZNY | △ | mpos
+| [ぷりぷりぷーる] | 0% | 0.1ZNY | 0.1ZNY | 〇 | mpos
 | [ココアプール] | 0% | 0.1ZNY | 0.1ZNY | × | mpos
 | [Knyacki pool] | 0% | 0ZNY | 0ZNY | × | mpos
 | [Auriga BitZeny Pool] | 0% | 0.1ZNY | 0.1ZNY | ×<br>02/18 | mpos
@@ -58,16 +59,23 @@
 | [銭プール] | 1% | 0.1ZNY | 0.1ZNY | × | mpos
 | [ZenyPool] | 1% | 0.1ZNY | 0.1ZNY | × | mpos
 | [びっとぜにーどっとわーく] | 0.8% | 0ZNY | 0ZNY | × | mpos
-| [Pool-chan!] | 1% | 0.0001ZNY | 0.0001ZNY | ○ | mpos
+| [Pool-chan!] | 1% | 0.0001ZNY | 0.0001ZNY | 〇 | mpos
 |||||
+| [人のプール] | 0% || - | 〇 | nomp
 | [WPOOL] | 0.1% || - | ? | nomp
 | [kruptos:BitZeny Pool] | 0.1% || - | × | nomp
-| [mofumofu.me] | 0.1% || - | ○ | nomp
+| [mofumofu.me] | 0.1% || - | 〇 | nomp
 | [Daddy-pool] | 1% || - | △ | nomp
 | [Bluepool] | 1% || - | △ | nomp
-| [庶民プール] | 1% || - | ○ | nomp
+| [庶民プール] | 1% || - | 〇 | nomp
 |||||
-| [N-Engine] | 0% || ? | ○ | yiimp
-| [LycheeBit] | 1% || ? | ○ | yiimp
+| [N-Engine] | 0% || ? | 〇 | yiimp
+| [LycheeBit] | 1% || ? | 〇 | yiimp
 
-今現在存在しているサーバーはほぼ網羅しているはずです。足りなければ言ってください。
+今現在存在しているサーバーはほぼ網羅しているはずです。足りなければ言ってください。<br>
+<br>
+MPOSでのマイナーの走らせ方(minerd.exeの場合)<br>
+`minerd -a yescrypt -o <stratumアドレス> -u <ユーザー名.ワーカー名> -p <ワーカーパス>`<br>
+<br>
+NOMPでのマイナーの走らせ方(minerd.exeの場合)<br>
+`minerd -a yescrypt -o <stratumアドレス> -u <ZNYアドレス.ワーカー名>`
