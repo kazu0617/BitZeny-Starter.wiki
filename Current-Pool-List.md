@@ -29,6 +29,7 @@
 [Daddy-pool]: http://zny.daddy-pool.work/
 [Bluepool]: https://bitzeny.bluepool.info/
 [庶民プール]: https://nomp1.arunyastyle.com/
+[採掘だよ！全員集合！]: http://letsminezny.orz.hm:8080/
 
 [N-Engine]: https://crypto.n-engine.com/
 [LycheeBit]: https://www.lycheebit.com/
@@ -68,6 +69,7 @@
 | [Daddy-pool] | 1% || - | △ | nomp
 | [Bluepool] | 1% || - | △ | nomp
 | [庶民プール] | 1% || - | 〇 | nomp
+| [採掘だよ！全員集合！] | 1% || - | 〇 | nomp
 |||||
 | [N-Engine] | 0% || ? | 〇 | yiimp
 | [LycheeBit] | 1% || ? | 〇 | yiimp
