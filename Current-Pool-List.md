@@ -37,6 +37,11 @@
 
 今現在、BitZenyに対応した・BitZeny専用のプールリストです。（2018/02/13現在）<br>
 また、BitZeny2.0化が進んでいるかに関しましては、半公式プロジェクトのほうでもまとまっておりますので、もしよければ[そちら][Official]もご確認ください。<br>
+MPOSでのマイナーの走らせ方(minerd.exeの場合)<br>
+`minerd -a yescrypt -o <stratumアドレス> -u <ユーザー名.ワーカー名> -p <ワーカーパス>`<br>
+<br>
+NOMP/YIIMPでのマイナーの走らせ方(minerd.exeの場合)<br>
+`minerd -a yescrypt -o <stratumアドレス> -u <ZNYアドレス.ワーカー名>`
 
 | Pool名 | Fee |TX Fee Auto|TX Fee Manual| 2.0化<br>情報 | Pool Type
 |:---:|:---:|:---:|:---:|:---:|:---:|
@@ -67,7 +72,6 @@
 | [mofumofu.me] | 0.1% || - | 〇 | zny-nomp
 | [SOYMILK-POOL-NOMP] | 0% || - | ? |nomp
 | [WPOOL] | 0.1% || - | ? | nomp
-
 | [kruptos:BitZeny Pool] | 0.1% || - | × | nomp
 | [Daddy-pool] | 1% || - | △ | nomp
 | [Bluepool] | 1% || - | △ | nomp
@@ -77,10 +81,4 @@
 | [N-Engine] | 0% || ? | 〇 | yiimp
 | [LycheeBit] | 1% || ? | 〇 | yiimp
 
-今現在存在しているサーバーはほぼ網羅しているはずです。足りなければ言ってください。<br>
-<br>
-MPOSでのマイナーの走らせ方(minerd.exeの場合)<br>
-`minerd -a yescrypt -o <stratumアドレス> -u <ユーザー名.ワーカー名> -p <ワーカーパス>`<br>
-<br>
-NOMPでのマイナーの走らせ方(minerd.exeの場合)<br>
-`minerd -a yescrypt -o <stratumアドレス> -u <ZNYアドレス.ワーカー名>`
+今現在存在しているサーバーはほぼ網羅しているはずです。足りなければ言ってください。
