@@ -30,6 +30,7 @@
 [Bluepool]: https://bitzeny.bluepool.info/
 [庶民プール]: https://nomp1.arunyastyle.com/
 [採掘だよ！全員集合！]: http://letsminezny.orz.hm:8080/
+[SOYMILK-POOL-NOMP]: https://bitzenypool.soymilk.work/
 
 [N-Engine]: https://crypto.n-engine.com/
 [LycheeBit]: https://www.lycheebit.com/
@@ -62,10 +63,12 @@
 | [びっとぜにーどっとわーく] | 0.8% | 0ZNY | 0ZNY | × | mpos
 | [Pool-chan!] | 1% | 0.0001ZNY | 0.0001ZNY | 〇 | mpos
 |||||
-| [人のプール] | 0% || - | 〇 | nomp
+| [人のプール] | 0% || - | 〇 | zny-nomp
+| [mofumofu.me] | 0.1% || - | 〇 | zny-nomp
+| [SOYMILK-POOL-NOMP] | 0% || - | ? |nomp
 | [WPOOL] | 0.1% || - | ? | nomp
+
 | [kruptos:BitZeny Pool] | 0.1% || - | × | nomp
-| [mofumofu.me] | 0.1% || - | 〇 | nomp
 | [Daddy-pool] | 1% || - | △ | nomp
 | [Bluepool] | 1% || - | △ | nomp
 | [庶民プール] | 1% || - | 〇 | nomp
