@@ -21,6 +21,7 @@
 [ZenyPool]: https://zenypool.com/
 [びっとぜにーどっとわーく]: https://bitzeny.work/
 [Pool-chan!]: https://pool-chan.me/
+[大人の自由研究]: https://ukkey3.space/bitzeny/
 
 [人のプール]: http://mining.zinntikumugai.xyz/
 [WPOOL]: https://wpool.work/
@@ -56,6 +57,7 @@
 | [Hoge Pool] | 1% | 0.01ZNY | 0.01ZNY | × | mpos
 | [MDpool] | 0.2% | 0.01ZNY | 0.01ZNY | × | mpos
 | [Miso Soupool] | 0.5% | 0.1ZNY | 0.1ZNY | × | mpos
+| [大人の自由研究] | 1% | 0.1ZNY | 0.1ZNY | × | mpos
 | [wmapool] | 0.5% | 0ZNY | 0ZNY | × | mpos
 | [銭プール] | 1% | 0.1ZNY | 0.1ZNY | × | mpos
 | [ZenyPool] | 1% | 0.1ZNY | 0.1ZNY | × | mpos
