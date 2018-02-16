@@ -31,12 +31,18 @@
 [Bluepool]: https://bitzeny.bluepool.info/
 [庶民プール]: https://nomp1.arunyastyle.com/
 [採掘だよ！全員集合！]: http://letsminezny.orz.hm:8080/
+[SOYMILK-POOL-NOMP]: https://bitzenypool.soymilk.work/
 
 [N-Engine]: https://crypto.n-engine.com/
 [LycheeBit]: https://www.lycheebit.com/
 
 今現在、BitZenyに対応した・BitZeny専用のプールリストです。（2018/02/13現在）<br>
 また、BitZeny2.0化が進んでいるかに関しましては、半公式プロジェクトのほうでもまとまっておりますので、もしよければ[そちら][Official]もご確認ください。<br>
+MPOSでのマイナーの走らせ方(minerd.exeの場合)<br>
+`minerd -a yescrypt -o <stratumアドレス> -u <ユーザー名.ワーカー名> -p <ワーカーパス>`<br>
+<br>
+NOMP/YIIMPでのマイナーの走らせ方(minerd.exeの場合)<br>
+`minerd -a yescrypt -o <stratumアドレス> -u <ZNYアドレス.ワーカー名>`
 
 | Pool名 | Fee |TX Fee Auto|TX Fee Manual| 2.0化<br>情報 | Pool Type
 |:---:|:---:|:---:|:---:|:---:|:---:|
@@ -64,10 +70,11 @@
 | [びっとぜにーどっとわーく] | 0.8% | 0ZNY | 0ZNY | × | mpos
 | [Pool-chan!] | 1% | 0.0001ZNY | 0.0001ZNY | 〇 | mpos
 |||||
-| [人のプール] | 0% || - | 〇 | nomp
+| [人のプール] | 0% || - | 〇 | zny-nomp
+| [mofumofu.me] | 0.1% || - | 〇 | zny-nomp
+| [SOYMILK-POOL-NOMP] | 0% || - | ? |nomp
 | [WPOOL] | 0.1% || - | ? | nomp
 | [kruptos:BitZeny Pool] | 0.1% || - | × | nomp
-| [mofumofu.me] | 0.1% || - | 〇 | nomp
 | [Daddy-pool] | 1% || - | △ | nomp
 | [Bluepool] | 1% || - | △ | nomp
 | [庶民プール] | 1% || - | 〇 | nomp
@@ -76,10 +83,4 @@
 | [N-Engine] | 0% || ? | 〇 | yiimp
 | [LycheeBit] | 1% || ? | 〇 | yiimp
 
-今現在存在しているサーバーはほぼ網羅しているはずです。足りなければ言ってください。<br>
-<br>
-MPOSでのマイナーの走らせ方(minerd.exeの場合)<br>
-`minerd -a yescrypt -o <stratumアドレス> -u <ユーザー名.ワーカー名> -p <ワーカーパス>`<br>
-<br>
-NOMPでのマイナーの走らせ方(minerd.exeの場合)<br>
-`minerd -a yescrypt -o <stratumアドレス> -u <ZNYアドレス.ワーカー名>`
+今現在存在しているサーバーはほぼ網羅しているはずです。足りなければ言ってください。
