@@ -47,7 +47,7 @@ NOMP/YIIMPでのマイナーの走らせ方(minerd.exeの場合)<br>
 | Pool名 | Fee |TX Fee Auto|TX Fee Manual| 2.0化<br>情報 | Pool Type
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | [とある鯖管理人が運営するBitZeny採掘所<br>【とさか採掘所】] | 0% | 0.1ZNY | 0ZNY | 〇 | mpos
-| [俺のプール＠東京店] | 0% | 0.1ZNY | 0.1ZNY | △ | mpos
+| [俺のプール＠東京店] | 0% | 0.1ZNY | 0.1ZNY | 〇 | mpos
 | [ぷりぷりぷーる] | 0% | 0.1ZNY | 0.1ZNY | 〇 | mpos
 | [ココアプール] | 0% | 0.1ZNY | 0.1ZNY | × | mpos
 | [Knyacki pool] | 0% | 0ZNY | 0ZNY | × | mpos
@@ -55,7 +55,7 @@ NOMP/YIIMPでのマイナーの走らせ方(minerd.exeの場合)<br>
 | [禅風 : A Bitzeny Mining Pool] | 0% | ? | 0.1ZNY | × | mpos
 | [powerpool for BitZeny] | 0% | 0ZNY | 0ZNY | × | mpos
 | [コインラッシュ] | 0% | 0.1ZNY | 0.1ZNY | ×<br>M:02-03 | mpos
-| [Fi Pool] | 0% | 0.5ZNY | 0.5ZNY | × | mpos
+| [Fi Pool] | 0% | 0.5ZNY | 0.5ZNY | 〇 | mpos
 | [Bunnymining] | 0% | 0.1ZNY | 0.1ZNY | × | mpos
 | [BitZenyPool　寛 永 通 宝] | 0% | 0.1ZNY | 0.1ZNY | ×<br>ASAP | mpos
 |||||
