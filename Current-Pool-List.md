@@ -36,7 +36,7 @@
 [N-Engine]: https://crypto.n-engine.com/
 [LycheeBit]: https://www.lycheebit.com/
 
-今現在、BitZenyに対応した・BitZeny専用のプールリストです。（2018/02/18現在）<br>
+今現在、BitZenyに対応した・BitZeny専用のプールリストです。（2018/02/23現在）<br>
 また、BitZeny2.0化が進んでいるかに関しましては、半公式プロジェクトのほうでもまとまっておりますので、もしよければ[そちら][Official]もご確認ください。<br>
 MPOSでのマイナーの走らせ方(minerd.exeの場合)<br>
 `minerd -a yescrypt -o <stratumアドレス> -u <ユーザー名.ワーカー名> -p <ワーカーパス>`<br>
