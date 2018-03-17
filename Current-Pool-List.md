@@ -10,7 +10,7 @@
 [コインラッシュ]: https://coinrush.work/
 [Happy Miner]: https://zny.happy-miner.cc/
 [Fi Pool]: https://fipool.com/bitzeny/
-[Bunnymining]: https://bunnymining.work/bitzeny/ 
+[うさぎコイン発掘所]: https://bunnymining.work/bitzeny/ 
 [BitZenyPool　寛 永 通 宝]: https://portal.bitzenypool.work/ 
 [みずたまり]: https://bitzeny.mizutamari.work/
 [Hoge Pool]: https://hogepool.net/
@@ -56,7 +56,7 @@ NOMP/YIIMPでのマイナーの走らせ方(minerd.exeの場合)<br>
 | [powerpool for BitZeny] | 0% | 0ZNY | 0ZNY | × | mpos
 | [コインラッシュ] | 0% | 0.1ZNY | 0.1ZNY | ×<br>M:02-03 | mpos
 | [Fi Pool] | 0% | 0.5ZNY | 0.5ZNY | 〇 | mpos
-| [Bunnymining] | 0% | 0.1ZNY | 0.1ZNY | × | mpos
+| [うさぎコイン発掘所] | 0% | 0.1ZNY | 0.1ZNY | × | mpos
 | [BitZenyPool　寛 永 通 宝] | 0% | 0.1ZNY | 0.1ZNY | ×<br>ASAP | mpos
 |||||
 | [みずたまり] | 1% | 0ZNY | 0ZNY | × | mpos
