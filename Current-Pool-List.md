@@ -52,6 +52,13 @@ NOMP/YIIMPでのマイナーの走らせ方(minerd.exeの場合)
   
 | Pool名 | Fee |TX Fee Auto|TX Fee Manual| 2.0化<br>情報 | Pool Type
 |:---:|:---:|:---:|:---:|:---:|:---:|
+| [人のプール] | 0% || - | 〇 | zny-nomp
+| [mofumofu.me] | 0.5% || - | 〇 | zny-nomp
+| [kruptos:BitZeny Pool] | 0.1% || - | 〇 | nomp
+| [Daddy-pool] | 1% || - | 〇 | nomp
+|||||
+| [pecadol pool] | 1% || ? | 〇 | yiimp
+|||||
 | [とある鯖管理人が運営するBitZeny採掘所<br>【とさか採掘所】] | 0% | 0.1ZNY | 0ZNY | 〇 | mpos
 | [ぷりぷりぷーる] | 0% | 0.1ZNY | 0.1ZNY | 〇 | mpos
 | [ココアプール] | 0% | 0.1ZNY | 0.1ZNY | 〇 | mpos
@@ -71,12 +78,6 @@ NOMP/YIIMPでのマイナーの走らせ方(minerd.exeの場合)
 | [銭プール] | 1% | 0.1ZNY | 0.1ZNY | 〇 | mpos
 | [ZenyPool] | 1% | 0.1ZNY | 0.1ZNY | 〇 | mpos
 | [びっとぜにーどっとわーく] | 0.8% | 0ZNY | 0ZNY | 〇 | mpos
-|||||
-| [人のプール] | 0% || - | 〇 | zny-nomp
-| [mofumofu.me] | 0.5% || - | 〇 | zny-nomp
-| [kruptos:BitZeny Pool] | 0.1% || - | 〇 | nomp
-| [Daddy-pool] | 1% || - | 〇 | nomp
-|||||
-| [pecadol pool] | 1% || ? | 〇 | yiimp
+
 
 今現在存在しているサーバーはほぼ網羅しているはずです。足りなければ言ってください。
