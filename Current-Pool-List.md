@@ -37,8 +37,13 @@
 [LycheeBit]: https://www.lycheebit.com/
 [pecadol pool]: https://pool.pecadol.xyz/
 
-今現在、BitZenyに対応した・BitZeny専用のプールリストです。（2018/02/23現在）<br>
-また、BitZeny2.0化が進んでいるかに関しましては、半公式プロジェクトのほうでもまとまっておりますので、もしよければ[そちら][Official]もご確認ください。<br>
+BitZeny対応プールをまとめたリストです。（2018/09/17現在）<br>
+今年始め頃、2.0対応状況をまとめるために作成されましたが、分裂せずに正常に移行しました。<br>
+引き続き50%問題を回避するためにいろいろなプールを探すための一つの指標として使っていただければ幸いです。
+
+BitZeny Official Site: [Official]
+BitZenyのminerdに関してはいくつかのものが既に存在しておりますので掲載を見送ります。
+
 MPOSでのマイナーの走らせ方(minerd.exeの場合)<br>
 `minerd -a yescrypt -o <stratumアドレス> -u <ユーザー名.ワーカー名> -p <ワーカーパス>`<br>
 <br>
@@ -48,7 +53,6 @@ NOMP/YIIMPでのマイナーの走らせ方(minerd.exeの場合)<br>
 | Pool名 | Fee |TX Fee Auto|TX Fee Manual| 2.0化<br>情報 | Pool Type
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | [とある鯖管理人が運営するBitZeny採掘所<br>【とさか採掘所】] | 0% | 0.1ZNY | 0ZNY | 〇 | mpos
-| [俺のプール＠東京店] | 0% | 0.1ZNY | 0.1ZNY | 〇 | mpos
 | [ぷりぷりぷーる] | 0% | 0.1ZNY | 0.1ZNY | 〇 | mpos
 | [ココアプール] | 0% | 0.1ZNY | 0.1ZNY | 〇 | mpos
 | [Auriga BitZeny Pool] | 0% | 0.1ZNY | 0.1ZNY | 〇 | mpos
@@ -58,6 +62,7 @@ NOMP/YIIMPでのマイナーの走らせ方(minerd.exeの場合)<br>
 | [うさぎコイン発掘所] | 0% | 0.1ZNY | 0.1ZNY | 〇 | mpos
 | [BitZenyPool　寛 永 通 宝] | 0% | 0.1ZNY | 0.1ZNY | 〇 | mpos
 |||||
+| [俺のプール＠東京店] | 0.5% | 0.1ZNY | 0.1ZNY | 〇 | mpos
 | [みずたまり] | 1% | 0ZNY | 0ZNY | 〇 | mpos
 | [Hoge Pool] | 1% | 0.01ZNY | 0.01ZNY | 〇 | mpos
 | [MDpool] | 0.2% | 0.01ZNY | 0.01ZNY | 〇 | mpos
